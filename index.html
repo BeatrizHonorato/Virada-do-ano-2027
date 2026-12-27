@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virada da Honra — 2027 | Celular</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage" aria-label="Projeção da Virada da Honra 2027">
+<section id="first" class="scene" aria-label="Contagem regressiva para o ano novo">
+<img class="art" alt="Virada da Honra — 31 de dezembro às 21 horas" src="img/fundo-contagem.png">
+<div id="timer" role="timer" aria-label="Tempo restante">
+<div class="unit"><span id="days" class="digits">00</span><span class="unit-label">DIAS</span></div><span class="colon" aria-hidden="true">:</span>
+<div class="unit"><span id="hours" class="digits">00</span><span class="unit-label">HORAS</span></div><span class="colon" aria-hidden="true">:</span>
+<div class="unit"><span id="minutes" class="digits">00</span><span class="unit-label">MINUTOS</span></div><span class="colon" aria-hidden="true">:</span>
+<div class="unit"><span id="seconds" class="digits">00</span><span class="unit-label">SEGUNDOS</span></div>
+</div>
+</section>
+<section id="second" class="scene" hidden aria-label="Jubileu de Ouro — Jeremias 29:11">
+<div id="logoFrame">
+<img class="art" alt="50 anos — Jubileu de Ouro — 1977 a 2027" src="img/logo-jubileu.webp">
+<img id="cleanPatch" alt="" aria-hidden="true" src="img/logo-sem-pomba.png" hidden>
+<div id="doveFlight" aria-hidden="true" hidden><img id="doveBird" src="img/logo-jubileu.webp" alt=""></div>
+</div>
+<canvas id="fireworks" aria-hidden="true" hidden></canvas>
+<div id="greeting" hidden><h1>FELIZ ANO NOVO</h1></div>
+<div id="verse" hidden>
+<div class="rule"></div>
+<blockquote><span>“Porque eu bem sei os pensamentos que penso de vós,</span><span>diz o Senhor; pensamentos de paz e não de mal,</span><span>para vos dar o fim que esperais.”</span></blockquote>
+<cite>JEREMIAS 29:11</cite>
+</div>
+</section>
+<div id="test-badge" hidden>MODO TESTE</div>
+</main>
+<nav id="controls" aria-label="Controles da apresentação" hidden>
+<button class="primary" id="mobile-full" type="button">Tela cheia</button>
+<span id="control-note">Toque na tela para abrir em tela cheia.</span>
+</nav>
+<noscript>Este visualizador não executa JavaScript. Abra o arquivo em um navegador ou visualizador HTML que permita JavaScript para iniciar a contagem regressiva.</noscript>
+<script src="js/script.js"></script>
+</body>
+</html>

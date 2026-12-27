@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#020409;color:#fff}
+body{font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center}
+#stage{position:relative;width:min(100vw,177.777778vh);aspect-ratio:16/9;max-height:100vh;overflow:hidden;container-type:inline-size;background:#020409}
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene[hidden]{display:none!important}
+#first .art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#timer{position:absolute;left:23%;right:23%;top:78.1%;height:13%;display:flex;align-items:center;justify-content:center;gap:1.05cqw;z-index:1;background:linear-gradient(90deg,transparent,#02050de8 13%,#02050df2 50%,#02050de8 87%,transparent);padding:.15cqw 1.4cqw .2cqw}
+.unit{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;min-width:0}
+.digits,.colon{color:#ffdea1;font-family:Arial,Helvetica,sans-serif;font-size:4.65cqw;font-weight:700;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:.05em;text-shadow:0 0 .35cqw #b36b23,0 .12cqw .3cqw #000}
+.colon{font-size:4.0cqw;align-self:center;transform:translateY(-.55cqw);color:#e1b366;flex:0 0 auto}
+.unit-label{color:#f4d399;font-size:1.02cqw;font-weight:600;letter-spacing:.16em;margin-top:.32cqw;line-height:1.2}
+#second{background:radial-gradient(ellipse at 49% 36%,#071017,#03060a 75%);text-align:center}
+#second .art{position:absolute;inset:0 0 auto;width:100%;height:69%;object-fit:contain;display:block}
+#verse{position:absolute;left:7%;right:7%;top:67%;bottom:5%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.05cqw}
+#verse .rule{width:11%;height:1px;background:linear-gradient(90deg,transparent,#e4ba77,transparent)}
+#verse blockquote{margin:0;font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:3.03cqw;line-height:1.2;color:#fff3d7;text-shadow:0 .15cqw .4cqw #000;max-width:100%}
+#verse blockquote span{display:block}
+#verse cite{font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:1.38cqw;letter-spacing:.22em;color:#e1b878;font-weight:700}
+#test-badge{position:absolute;top:1%;right:1%;z-index:3;font:700 1.05cqw Arial;padding:.38cqw .7cqw;background:#a33c16;color:white;border-radius:.3cqw}
+#test-badge[hidden]{display:none}
+
+/* Controles por toque, separados da arte e invisíveis durante a projeção. */
+#controls{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;background:#111823f5;border:1px solid #9c773d;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;width:max-content;max-width:calc(100vw - 20px);padding:10px;box-shadow:0 8px 30px #0009;font:600 14px Arial,Helvetica,sans-serif;opacity:1;transition:opacity .18s;touch-action:manipulation}
+#controls[hidden]{display:none!important}
+#controls button{border:1px solid #80693e;border-radius:9px;background:#202a38;color:#fff;min-height:44px;padding:10px 12px;font:inherit;cursor:pointer}
+#controls button.primary{background:#e1ba75;color:#191208;border-color:#e1ba75}
+#control-note{flex-basis:100%;text-align:center;font-size:11px;color:#ddd2ba;line-height:1.25}
+#stage{touch-action:manipulation}
+#stage:fullscreen{width:min(100vw,177.777778vh);height:auto;aspect-ratio:16/9}
+noscript{position:fixed;inset:0;z-index:50;background:#111;color:white;padding:24px;font:18px/1.5 Arial}
+@media(orientation:portrait){#controls{width:min(95%,420px);bottom:max(24px,env(safe-area-inset-bottom))}}
+
+/* Only the post-midnight scene is enhanced. */
+#logoFrame{position:absolute;top:0;left:50%;transform:translateX(-50%);height:69%;width:71.740cqw;aspect-ratio:1536 / 831;max-width:100%}
+#logoFrame .art{inset:0;width:100%;height:100%;object-fit:fill}
+#cleanPatch{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;clip-path:polygon(39.679% 27.214%,41.081% 26.579%,42.749% 26.706%,44.484% 27.468%,46.286% 28.865%,48.088% 30.642%,49.556% 33.181%,51.424% 35.974%,52.959% 33.181%,54.561% 30.134%,56.496% 27.595%,58.498% 25.818%,60.566% 24.929%,62.235% 24.675%,64.170% 25.183%,63.035% 27.087%,61.834% 29.372%,60.700% 32.292%,59.299% 35.212%,57.897% 37.244%,56.963% 38.386%,58.164% 39.656%,59.032% 41.052%,59.766% 42.830%,58.031% 42.449%,56.896% 42.830%,55.562% 43.972%,54.360% 45.242%,53.092% 46.004%,51.825% 46.258%,50.490% 45.877%,48.955% 44.607%,47.354% 43.084%,46.019% 41.814%,44.551% 40.925%,42.816% 39.783%,43.550% 38.132%,44.417% 36.609%,45.685% 35.085%,44.751% 33.562%,43.683% 31.404%,42.482% 29.499%,41.214% 28.103%);z-index:1}
+#cleanPatch[hidden],#doveFlight[hidden],#greeting[hidden],#verse[hidden],#fireworks[hidden]{display:none!important}
+#doveFlight{position:absolute;inset:0;transform-origin:51.7% 36.1%;z-index:3;will-change:transform}
+#doveFlight img{position:absolute;inset:0;width:100%;height:100%;clip-path:polygon(39.974% 27.677%,41.341% 27.076%,42.969% 27.196%,44.661% 27.918%,46.419% 29.242%,48.177% 30.927%,49.609% 33.333%,51.432% 35.981%,52.930% 33.333%,54.492% 30.445%,56.380% 28.039%,58.333% 26.354%,60.352% 25.511%,61.979% 25.271%,63.867% 25.752%,62.760% 27.557%,61.589% 29.723%,60.482% 32.491%,59.115% 35.259%,57.747% 37.184%,56.836% 38.267%,58.008% 39.471%,58.854% 40.794%,59.570% 42.479%,57.878% 42.118%,56.771% 42.479%,55.469% 43.562%,54.297% 44.765%,53.060% 45.487%,51.823% 45.728%,50.521% 45.367%,49.023% 44.164%,47.461% 42.720%,46.159% 41.516%,44.727% 40.674%,43.034% 39.591%,43.750% 38.026%,44.596% 36.582%,45.833% 35.138%,44.922% 33.694%,43.880% 31.649%,42.708% 29.844%,41.471% 28.520%);transform-origin:51.7% 36.1%;will-change:transform;filter:brightness(0) invert(1) drop-shadow(0 0 .25cqw #fff7c8)}
+#fireworks{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+#verse{z-index:4}
+#greeting{position:absolute;left:5%;right:5%;top:67%;bottom:5%;display:flex;align-items:center;justify-content:center;text-align:center;z-index:4;pointer-events:none}
+#greeting h1{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:6.4cqw;font-weight:700;line-height:1.08;letter-spacing:.045em;color:#ffe2a0;text-shadow:0 .15cqw .32cqw #050301,0 0 .85cqw #d78723aa}
